@@ -15,7 +15,7 @@ One line, the funniest excuse for calling in sick, built for the
 
 `main.ts` (Node 22, standard library only) assembles the line from
 its three beats — the rating scorecard, the banana, the apology —
-checks the gate (one line, 1 to 160 characters; the line is 142),
+checks the gate (one line, 1 to 160 characters; the line is 141),
 and writes it to `/output/entry.txt`. Deterministic: same bytes
 every run, no network, no input, no randomness, no clock.
 
